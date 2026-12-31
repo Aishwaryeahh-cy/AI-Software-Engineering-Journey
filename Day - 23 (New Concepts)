@@ -1,0 +1,90 @@
+# Day 01 – Introduction to Artificial Intelligence
+
+**Week:** 01  
+**Topic:** AI, Machine Learning, Deep Learning & Generative AI  
+**Learning Track:** AI / GenAI Fundamentals
+
+## 1. What I Learned
+
+Today, I explored the fundamentals of Artificial Intelligence and understood how different AI technologies are connected.
+
+### Topics Covered
+
+- **Artificial Intelligence (AI):** Machines performing tasks that require intelligent behaviour.
+- **Machine Learning (ML):** Systems learning patterns from data.
+- **Deep Learning (DL):** Machine Learning using multi-layer neural networks.
+- **Generative AI:** AI systems generating text, images, audio, video and code.
+- **Natural Language Processing (NLP):** Enabling computers to process human language.
+- **Neural Networks:** Computational models consisting of interconnected processing units.
+- **Training:** Learning patterns from data.
+- **Inference:** Generating predictions or responses using a trained model.
+
+## 2. Understanding the Relationship
+
+AI → Machine Learning → Deep Learning → Generative AI.
+
+This is a simplified representation of their relationship.
+
+## 3. Real-World Applications
+
+| Technology | Application |
+|---|---|
+| AI | Google Maps |
+| ML | Email spam detection |
+| Deep Learning | Face recognition |
+| Generative AI | ChatGPT |
+| NLP | Language translation |
+
+## 4. Training vs Inference
+
+- Training: A model learns patterns using data.
+- Inference: A trained model processes new inputs and generates outputs.
+
+## 5. Practical Exercise
+
+Created a basic Python program using conditional statements to classify customers based on spending.
+
+**Concept learned:** Rule-based programming is different from Machine Learning because the conditions are manually defined rather than learned from data.
+
+## 6. Career Applications
+
+- Software Engineering: AI integration into applications.
+- Data Analytics: Understanding patterns and predictions.
+- Business Analysis: Identifying AI-driven business opportunities.
+- QA Engineering: Testing AI-generated outputs and application behaviour.
+
+## 7. Key Takeaway
+
+Today, I established a foundation in AI terminology and understood the differences between traditional AI, Machine Learning, Deep Learning and Generative AI.
+
+**Next:** Day 02 – Supervised, Unsupervised and Reinforcement Learning.
+## 8. AI Tool Experiment
+
+**Tool:** Google Teachable Machine
+
+**Experiment:** Image classification using two classes (Pen and Bottle).
+
+**Steps performed:**
+1. Created two image classes.
+2. Added sample images.
+3. Trained the image classification model.
+4. Tested the model using new images.
+5. Observed its predictions.
+
+**Concepts demonstrated:** Training data, model training, inference and classification.
+
+## 9. Technology News – December 2026
+
+Read Google's December AI announcements covering Gemini Helium, Gemini Titanium, Nano Banana 3 and Lyria 4.
+
+**Key learning:** Modern AI is expanding into cybersecurity, image editing, music generation and efficient AI applications.
+
+Source: https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/
+
+## 10. My Learning Outcome
+
+I now understand the basic relationship between Artificial Intelligence, Machine Learning, Deep Learning and Generative AI.
+
+I also explored how a simple ML model can be trained and tested using an interactive browser-based tool.
+
+**Next:** Day 02 – Supervised, Unsupervised and Reinforcement Learning.
