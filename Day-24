@@ -1,0 +1,82 @@
+# Day 02 – Types of Machine Learning
+
+**Week:** 01  
+**Topic:** Supervised, Unsupervised and Reinforcement Learning  
+**Learning Track:** AI / Machine Learning
+
+## 1. What I Learned
+
+Today, I explored the three major learning approaches used in Machine Learning.
+
+### Supervised Learning
+- Learns from labelled datasets.
+- Uses input features and known outputs.
+- Main techniques: Classification and Regression.
+- Example: Spam detection and house price prediction.
+
+### Unsupervised Learning
+- Learns from unlabelled datasets.
+- Identifies hidden patterns and similarities.
+- Main technique: Clustering.
+- Example: Customer segmentation.
+
+### Reinforcement Learning
+- Learns through interaction with an environment.
+- Uses rewards and penalties.
+- Key concepts: Agent, Environment, Action and Reward.
+- Example: Game-playing AI and robotics.
+
+## 2. Important ML Terminology
+
+| Term | Meaning |
+|---|---|
+| Dataset | Collection of data |
+| Features | Input variables |
+| Label | Expected output |
+| Algorithm | Learning method |
+| Model | Trained learning system |
+| Classification | Predicting categories |
+| Regression | Predicting numerical values |
+| Clustering | Grouping similar data |
+
+## 3. Practical Experiments
+
+### Experiment 1 – Supervised Learning
+- Loaded the Iris flower dataset using Scikit-learn.
+- Separated features and labels.
+- Split the dataset into training and testing sets.
+- Trained a Decision Tree Classifier.
+- Generated predictions and evaluated accuracy.
+
+### Experiment 2 – Unsupervised Learning
+- Used the Iris dataset without its labels.
+- Implemented K-Means clustering.
+- Discovered three clusters.
+- Observed how an algorithm groups similar records.
+
+### Experiment 3 – Reinforcement Learning
+Studied an agent navigating an environment using actions, rewards and penalties.
+
+## 4. Tools Explored
+
+- Google Colab – Browser-based Python and ML experimentation.
+- Scikit-learn – Python machine learning library.
+- Orange Data Mining – Visual machine learning and data exploration.
+
+## 5. Industry Applications
+
+- Banking: Fraud classification.
+- Retail: Customer segmentation.
+- Real Estate: House price prediction.
+- Robotics: Reinforcement learning.
+- Business Analytics: Sales forecasting and customer analysis.
+
+## 6. Technology News
+
+Read about China's proposed comprehensive AI law and the growing focus on AI safety, human oversight and responsible AI development.
+
+## 7. Key Takeaway
+
+I learned how supervised, unsupervised and reinforcement learning differ, and implemented basic classification and clustering experiments using Python and Scikit-learn.
+
+**Next:** Day 03 – Neural Networks, Neurons, Weights, Biases and Training.
